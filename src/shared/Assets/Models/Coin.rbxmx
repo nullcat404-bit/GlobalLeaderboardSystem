@@ -1,0 +1,26 @@
+<roblox xmlns:xmime="http://www.w3.org/2005/05/xmlmime" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.roblox.com/roblox.xsd" version="4">
+    <Item class="MeshPart" referent="RBX1">
+        <Properties>
+            <string name="Name">Coin</string>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">false</bool>
+            <Vector3 name="Size"><X>3.16</X><Y>3.16</Y><Z>0.55</Z></Vector3>
+            <Content name="MeshId"><url>rbxassetid://3889754162</url></Content>
+            <token name="Material">272</token>
+        </Properties>
+        <Item class="Decal" referent="RBX2">
+            <Properties>
+                <string name="Name">Decal1</string>
+                <Content name="Texture"><url>rbxassetid://3889396661</url></Content>
+                <token name="Face">2</token>
+            </Properties>
+        </Item>
+        <Item class="Decal" referent="RBX3">
+            <Properties>
+                <string name="Name">Decal2</string>
+                <Content name="Texture"><url>rbxassetid://3889396661</url></Content>
+                <token name="Face">5</token>
+            </Properties>
+        </Item>
+    </Item>
+</roblox>
